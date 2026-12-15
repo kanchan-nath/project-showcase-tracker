@@ -1,0 +1,55 @@
+{
+  "spreadsheet_id": "129cT4I9xpB7WpLmHltEsSJzdG-OfY4fO_-z1MCX4arw",
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/129cT4I9xpB7WpLmHltEsSJzdG-OfY4fO_-z1MCX4arw/edit",
+  "timezone": "Asia/Kolkata",
+  "sheets": {
+    "top_picks": {
+      "id": 0,
+      "title": "Top Video Picks"
+    },
+    "all_projects": {
+      "id": 123321942,
+      "title": "All Projects & Repos"
+    },
+    "templates": {
+      "id": 875167280,
+      "title": "Video & AI Templates"
+    },
+    "sync_log": {
+      "id": 1204616552,
+      "title": "Sync Log"
+    }
+  },
+  "scan_paths": {
+    "coding": "~/Coding",
+    "hackathons": "~/Coding/hackathons",
+    "desktop": "~/Desktop",
+    "scratch": "~/.gemini/antigravity/scratch",
+    "downloads": "~/Downloads",
+    "skills": "~/.gemini/config/skills"
+  },
+  "skip_dirs": [
+    "node_modules",
+    ".git",
+    "__pycache__",
+    ".venv",
+    "untitled folder",
+    "infinix_x666_backup_20261128",
+    "Kanchan_Nath_Tailored_Resumes",
+    "AiPrise",
+    "AiPrise_ArchitectureB",
+    "Audio",
+    "B rolls",
+    "SFX Sound Effects",
+    "Videos",
+    "cloud_pack",
+    "generated_broll",
+    "source-record-0.5.0-macos",
+    "source-record-0.5.0-macos 2",
+    "wispr-flow-data-export-b7d1b433-52be-4b91-9c64-a13a40790cc1"
+  ],
+  "skip_dir_prefixes": [
+    "tailored_resumes_",
+    "WhatsApp Unknown "
+  ]
+}
